@@ -62,5 +62,6 @@ if __name__ == "__main__":
 
     print(f"Final value is {currentVal} your goal value was {pid.setPoint}")
     print("Im trying GIT:)")
+    print("Trying commit again")
     pid.plotCurrentVal(listOutputs)
 
